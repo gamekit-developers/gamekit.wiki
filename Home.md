@@ -1,5 +1,4 @@
 ***
-![sitelogo](http://gamekit.org/forum/styles/prosilver/imageset/site_logo.gif)  
 ### GAMEKIT'S WIKI   
 # Introduction   
 ***   
